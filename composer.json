@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-sip-troubleshooting",
+    "description": "VICIdial SIP Troubleshooting: Fix One-Way Audio, 503s, and Registration Failures",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "sip",
+        "troubleshooting"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-sip-troubleshooting/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialSipTroubleshooting\\": "src/"
+        }
+    }
+}
